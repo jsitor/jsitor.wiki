@@ -10,3 +10,6 @@ Features in roadmap -
 7. Run modes - auto/manual
 8. Format/Indentation Support
 9. Console output support
+10. Hash based navigation for tab view
+11. Resizable editor views
+12. Github star count
