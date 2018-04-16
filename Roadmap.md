@@ -8,3 +8,5 @@ Features in roadmap -
 5. Tabs based layout
 6. SCSS/LESS supports
 7. Run modes - auto/manual
+8. Format/Indentation Support
+9. Console output support
