@@ -1,0 +1,10 @@
+Welcome to the jsitor wiki!
+
+Features in roadmap -
+1. Github login with gist support
+2. Embed support
+3. Transpiler/Compiler supports
+4. Customizable UI - Layouts, Themes, Fonts, Indentation
+5. Tabs based layout
+6. SCSS/LESS supports
+7. Run modes - auto/manual
