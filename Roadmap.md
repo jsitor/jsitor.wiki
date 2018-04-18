@@ -13,3 +13,5 @@ Features in roadmap -
 10. Hash based navigation for tab view
 11. Resizable editor views
 12. Github star count
+13. Desktop Application
+14. Mobile Application
