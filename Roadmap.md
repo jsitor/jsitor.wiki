@@ -15,3 +15,12 @@ Features in roadmap -
 12. Github star count
 13. Desktop Application
 14. Mobile Application
+15. Enhance UX
+16. Provide templates to get started
+17. Provide CDN links search(Use CDN api)
+18. Provide Download option to download all codes into a file.
+19. Provide option to create mutlple files just like plunker.js
+20. Provide some keyboard shortcuts - Download, Indentation, Code Commenting etc
+21. Show error in the editor itself
+22. Provide SASS/LESS support
+23. Provide TypeScript support
