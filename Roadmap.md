@@ -1,7 +1,7 @@
 Welcome to the jsitor wiki!
 
 Features in roadmap -
-1. Github login with gist support
+- [x] Github login with gist support
 2. Embed support
 3. Transpiler/Compiler supports
 4. Customizable UI - Layouts, Themes, Fonts, Indentation
