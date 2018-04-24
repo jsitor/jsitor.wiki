@@ -11,7 +11,7 @@ Features in roadmap -
 - [ ] Format/Indentation Support
 - [ ] Console output support
 - [ ] Hash based navigation for tab view
-- [ ] Resizable editor views
+- [x] Resizable editor views
 - [ ] Github star count
 - [ ] Desktop Application
 - [ ] Mobile Application
