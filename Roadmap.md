@@ -16,3 +16,5 @@ Features in roadmap -
 - [ ] Private and Public snippets support
 - [ ] Pagination on snippets list page
 - [ ] Write article over snippets
+- [ ] NodeJS - Multiple NodeJS version support
+- [ ] NodeJS - Npm install and package.json file support
