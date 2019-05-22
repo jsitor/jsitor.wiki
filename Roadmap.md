@@ -4,7 +4,7 @@ Features in roadmap -
 - [ ] Transpiler/Compiler supports
 - [ ] SCSS/LESS supports
 - [ ] Run modes - auto/manual
-- [ ] Format/Indentation Support
+- [x] Format/Indentation Support
 - [ ] Console output support
 - [ ] Snippet hit counts and ratings
 - [ ] Desktop Application
