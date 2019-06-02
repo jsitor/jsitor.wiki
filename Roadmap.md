@@ -1,12 +1,12 @@
 Welcome to the jsitor wiki!
 
 Features in roadmap -
-- [ ] Transpiler/Compiler supports
-- [ ] SCSS/LESS supports
+- [x] Transpiler/Compiler supports
+- [x] SCSS/LESS supports
 - [ ] Run modes - auto/manual
 - [x] Format/Indentation Support
 - [x] Console output support
-- [ ] Snippet hit counts and ratings
+- [x] Snippet hit counts and ratings
 - [ ] Desktop Application
 - [x] Mobile Application
 - [ ] Provide templates to get started
@@ -17,4 +17,4 @@ Features in roadmap -
 - [x] Pagination on snippets list page
 - [ ] Write article over snippets
 - [ ] NodeJS - Multiple NodeJS version support
-- [ ] NodeJS - Npm install and package.json file support
+- [x] NodeJS - Npm install and package.json file support
